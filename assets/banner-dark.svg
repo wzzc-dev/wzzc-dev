@@ -73,6 +73,6 @@
     <text x="72" y="185" class="sans" font-size="82" font-weight="800" letter-spacing="-1.5" fill="#F7F8F3">wzzc-dev</text>
     <rect x="72" y="215" width="95" height="6" rx="3" fill="#70E0BC"/>
     <rect x="167" y="215" width="55" height="6" rx="3" fill="#F06C5B"/>
-    <text x="72" y="265" class="sans" font-size="24" font-weight="500" fill="#F7F8F3" opacity="0.72">MoonBit 界面框架 · 桌面编辑器 · 工具链</text>
+    <text x="72" y="265" class="sans" font-size="24" font-weight="500" fill="#F7F8F3" opacity="0.72">MoonBit GUI framework · Desktop editors · Developer tooling</text>
   </g>
 </svg>
