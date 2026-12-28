@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">wzzc-dev</title>
+  <desc id="desc">wzzc-dev profile banner: MoonBit GUI framework, desktop editors and toolchain, with a mint crescent moon.</desc>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3.4s ease-in-out infinite alternate; }
+    .twinkle-slow { transform-box: fill-box; transform-origin: center; animation: twinkle 4.6s ease-in-out 0.9s infinite alternate; }
+    .orbit-spin { transform-box: view-box; transform-origin: 955px 170px; animation: orbit 90s linear infinite; }
+    @keyframes twinkle { from { opacity: 0.55; transform: scale(0.82) rotate(-6deg); } to { opacity: 1; transform: scale(1.08) rotate(6deg); } }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .twinkle, .twinkle-slow, .orbit-spin { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1114"/>
+      <stop offset="0.55" stop-color="#101820"/>
+      <stop offset="1" stop-color="#0F1F1D"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#70E0BC" stop-opacity="0.30"/>
+      <stop offset="0.6" stop-color="#70E0BC" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#70E0BC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0" stop-color="#A8F0D8"/>
+      <stop offset="0.55" stop-color="#70E0BC"/>
+      <stop offset="1" stop-color="#4BC79B"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#F7F8F3" opacity="0.06"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="340" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <circle cx="955" cy="170" r="150" fill="url(#halo)"/>
+
+    <!-- dashed orbit ring -->
+    <g class="orbit-spin">
+      <ellipse cx="955" cy="170" rx="168" ry="118" fill="none" stroke="#70E0BC" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="3 10" transform="rotate(-12 955 170)"/>
+      <circle cx="1085" cy="98" r="3.5" fill="#70E0BC" opacity="0.85"/>
+    </g>
+
+    <!-- crescent moon -->
+    <path d="M 979.8 218.0 A 62 62 0 0 1 928.6 122.9 A 54 54 0 0 0 979.8 218.0 Z" fill="url(#moon)"/>
+
+    <!-- sprout -->
+    <path d="M 846 264 C 842 244 840 230 838 214" fill="none" stroke="#70E0BC" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 838 214 C 822 208 810 194 808 176 C 826 180 838 194 838 214 Z" fill="#70E0BC" opacity="0.9"/>
+    <path d="M 840 222 C 856 216 868 202 870 184 C 852 188 840 202 840 222 Z" fill="#F3B64C" opacity="0.92"/>
+    <circle cx="838" cy="208" r="4" fill="#F7F8F3" opacity="0.9"/>
+
+    <!-- stars -->
+    <g class="twinkle">
+      <path d="M 822 81 C 823.5 88.5 825.5 90.5 833 92 C 825.5 93.5 823.5 95.5 822 103 C 820.5 95.5 818.5 93.5 811 92 C 818.5 90.5 820.5 88.5 822 81 Z" fill="#F3B64C"/>
+    </g>
+    <g class="twinkle-slow">
+      <circle cx="1108" cy="222" r="6" fill="#F06C5B"/>
+    </g>
+    <circle cx="886" cy="283" r="4.5" fill="#F7F8F3" opacity="0.85"/>
+
+    <!-- text -->
+    <text x="72" y="95" class="mono" font-size="18" letter-spacing="4.5" fill="#70E0BC" opacity="0.9">MOONBIT · GUI FRAMEWORK · DESKTOP TOOLING</text>
+    <text x="72" y="185" class="sans" font-size="82" font-weight="800" letter-spacing="-1.5" fill="#F7F8F3">wzzc-dev</text>
+    <rect x="72" y="215" width="95" height="6" rx="3" fill="#70E0BC"/>
+    <rect x="167" y="215" width="55" height="6" rx="3" fill="#F06C5B"/>
+    <text x="72" y="265" class="sans" font-size="24" font-weight="500" fill="#F7F8F3" opacity="0.72">MoonBit 界面框架 · 桌面编辑器 · 工具链</text>
+  </g>
+</svg>
